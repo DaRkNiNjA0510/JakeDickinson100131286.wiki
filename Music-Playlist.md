@@ -10,6 +10,10 @@ The list of Features that included are
 
 ## Test and Screenshots ##
 ![Screenshot 2023-11-03 151633](https://github.com/DaRkNiNjA0510/JakeDickinson100131286/assets/113191079/9f8ccdc9-7e67-47da-b0b4-6ce1dfcf55c6)
+![image_2023-11-03_154139594](https://github.com/DaRkNiNjA0510/JakeDickinson100131286/assets/113191079/d4a4630e-5108-46b9-8629-b5c736378b77)
+![image_2023-11-03_154207756](https://github.com/DaRkNiNjA0510/JakeDickinson100131286/assets/113191079/29fed680-409e-4e2e-ab1b-7b6ca2870769)
+![image_2023-11-03_154245485](https://github.com/DaRkNiNjA0510/JakeDickinson100131286/assets/113191079/e08fffad-4c61-4e67-96a9-04b40d43a1bc)
+![image_2023-11-03_154308546](https://github.com/DaRkNiNjA0510/JakeDickinson100131286/assets/113191079/f09f07fd-3d43-41a7-a32e-60192e374114)
 
 ## Evaluation ##
 With not being familer with java coding in general i first decided to try and create the music menu first with what limited knowleagement i had with java coding. 
