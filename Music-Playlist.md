@@ -1,7 +1,8 @@
 # Welcome to the JakeDickinson100131286 wiki!
 
 ## list of Features ##
-The list of Features that included are 
+
+The playlist currently features this list of Features Below 
 
 * Being able to add a song to a list
 * being able to remove songs from a list
